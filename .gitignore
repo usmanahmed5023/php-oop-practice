@@ -1,0 +1,46 @@
+# OS generated files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
+
+# IDE / Editor settings
+.vscode/
+.idea/
+nbproject/
+
+# PHPStorm / JetBrains specific
+*.iml
+
+# Composer dependencies
+/vendor/
+
+# Logs & cache
+*.log
+logs/
+cache/
+tmp/
+*.cache
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# PHP Unit testing cache (if any)
+.phpunit.result.cache
+
+# Backup files
+*.bak
+*.tmp
+*.swp
+*.swo
+
+# Node modules (if frontend scripts are added later)
+node_modules/
+
+# Generated diagrams or exports (optional - keep only final versions)
+*.drawio
+*.lucid
+*.svg
+
